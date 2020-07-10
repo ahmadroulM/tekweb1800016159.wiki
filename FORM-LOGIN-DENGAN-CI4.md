@@ -21,3 +21,7 @@ Berikut langkah-langkah untuk membuat FORM LOGIN:
 ![image](https://user-images.githubusercontent.com/62319241/87106782-64297200-c288-11ea-89ad-5c202699d4ad.png)
 
 5. koding Database.php untuk menghubungkan database ke form
+
+![image](https://user-images.githubusercontent.com/62319241/87106940-bcf90a80-c288-11ea-9d40-7064b7da2e7e.png)
+
+6. koding M_user.php untuk menghubungkan data pengguna yang sudah terdaftar di database ke form
