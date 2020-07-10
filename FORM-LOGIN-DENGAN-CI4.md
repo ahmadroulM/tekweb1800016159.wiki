@@ -13,3 +13,7 @@ Berikut langkah-langkah untuk membuat FORM LOGIN:
 ![image](https://user-images.githubusercontent.com/62319241/87106485-c46be400-c287-11ea-845a-5e10ff2303ee.png)
 
 3. koding user.php untuk peringatan bahwa username dan password belum dimasukkan
+
+![image](https://user-images.githubusercontent.com/62319241/87106620-101e8d80-c288-11ea-865d-a036c6679d16.png)
+
+4. koding Login.php untuk mengarahkan pengguna ke home page dengan mengisi email dan password dengan benar, jika ada ketidak sesuaian dengan data di database makan akan tampil peringatannya
