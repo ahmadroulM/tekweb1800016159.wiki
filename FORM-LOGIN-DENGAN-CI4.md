@@ -33,3 +33,6 @@ Berikut langkah-langkah untuk membuat FORM LOGIN:
 ![image](https://user-images.githubusercontent.com/62319241/87107173-49a3c880-c289-11ea-92ec-eb553cf1d547.png)
 
 8. berikut tampilan hasil dari form login yang sudah dibuat
+
+![image](https://user-images.githubusercontent.com/62319241/87107270-866fbf80-c289-11ea-9663-84c4b61a7348.png)
+
