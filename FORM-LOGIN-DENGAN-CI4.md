@@ -25,3 +25,7 @@ Berikut langkah-langkah untuk membuat FORM LOGIN:
 ![image](https://user-images.githubusercontent.com/62319241/87106940-bcf90a80-c288-11ea-9d40-7064b7da2e7e.png)
 
 6. koding M_user.php untuk menghubungkan data pengguna yang sudah terdaftar di database ke form
+
+![image](https://user-images.githubusercontent.com/62319241/87107048-f7fb3e00-c288-11ea-8a55-bbca481f4aad.png)
+
+7. kemudian seluruh file digabungkan dalam satu folder dan letakkan di C:\xampp\htdocs. selanjutnya buka cmd di tempat yang sama dan ketikkan php spark serve untuk memastikan instalasi Codeigniter berhasil. dan untuk membuka di browser gunakan http://localhost:8080
